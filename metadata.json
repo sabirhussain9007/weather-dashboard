@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Weather Dashboard",
+  "description": "A modern weather dashboard that provides real-time weather data and a 5-day forecast for any location using the Gemini API with Google Search grounding.",
+  "requestFramePermissions": []
+}
